@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Match Puzzle</title>
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="game-card">
+      <p class="eyebrow">Simple Browser Puzzle</p>
+      <h1>Fruit Match Puzzle</h1>
+      <p class="description">
+        Click two cards to reveal them. Match the same fruit to clear the 4x4 board.
+      </p>
+
+      <div class="status-row">
+        <div class="status-box">
+          <span class="status-label">Turns</span>
+          <strong id="turn-count">0</strong>
+        </div>
+        <div class="status-box">
+          <span class="status-label">Matches</span>
+          <strong><span id="match-count">0</span> / 8</strong>
+        </div>
+        <!-- Changed for the advanced-developer target: extra runtime metric panel. -->
+        <div class="status-box">
+          <span class="status-label">Time</span>
+          <strong id="time-count">0s</strong>
+        </div>
+        <div class="status-box">
+          <span class="status-label">State</span>
+          <strong id="state-label">ready</strong>
+        </div>
+      </div>
+
+      <div id="message" class="message">Press "Shuffle" to start a new round.</div>
+
+      <div id="board" class="board" aria-label="Fruit matching board"></div>
+
+      <div class="button-row">
+        <button id="shuffle-button" type="button">Shuffle</button>
+        <button id="reset-button" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
